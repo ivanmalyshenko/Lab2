@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>ЛР 2 – Каскадні таблиці стилів</title>
+
+    <style>
+        .internal-demo {
+            border: 1px dashed #999;
+            background-color: #fff8dc;
+            padding: 6px;
+            margin: 10px 0;
+            font-size: 14px;
+        }
+    </style>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="page">
+
+    <header id="main-header">
+        <h1>Лабораторна робота №2</h1>
+        <p id="header-tagline">Приклад сторінки для демонстрації CSS</p>
+    </header>
+
+    <nav id="main-nav">
+        <ul>
+            <li><a href="#tabs">Вкладки</a></li>
+            <li><a href="#float-demo">Float</a></li>
+            <li><a href="#form">Форма</a></li>
+        </ul>
+    </nav>
+
+    <div id="content-wrapper">
+        <!-- ОСНОВНИЙ КОНТЕНТ -->
+        <main id="main-content">
+            <h2>Основний контент</h2>
+
+            <p class="internal-demo">
+                Це абзац, оформлений за допомогою
+                внутрішнього стилю (<code>&lt;style&gt;</code> в секції
+                <code>&lt;head&gt;</code>).
+            </p>
+
+            <p>
+                А тут показано
+                <span style="color: darkred; font-weight: bold;">
+                    приклад inline-стилю
+                </span>
+                – властивості записані безпосередньо в атрибуті
+                <code>style</code> елемента <code>&lt;span&gt;</code>.
+            </p>
+
+            <!-- БЛОК С ВКЛАДКАМИ -->
+            <section id="tabs">
+                <h2>Вкладки (tabs)</h2>
+
+                <div class="tabs">
+                    <input type="radio" name="tabs" id="tab1">
+                    <label for="tab1">Вкладка 1</label>
+
+                    <input type="radio" name="tabs" id="tab2" checked>
+                    <label for="tab2">Вкладка 2</label>
+
+                    <input type="radio" name="tabs" id="tab3">
+                    <label for="tab3">Вкладка 3</label>
+
+                    <div id="content1" class="tab-content">
+                        <h3>sample content 1</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Donec gravida lorem vitae dui dignissim, quis tincidunt
+                            leo varius.
+                        </p>
+                    </div>
+
+                    <div id="content2" class="tab-content">
+                        <h3>sample content 2</h3>
+                        <p>
+                            Pellentesque hendrerit, lorem luctus porttitor vestibulum,
+                            eros sapien mattis libero, euismod congue neque nisi at ipsum.
+                        </p>
+                    </div>
+
+                    <div id="content3" class="tab-content">
+                        <h3>sample content 3</h3>
+                        <p>
+                            Cras non mi eget justo placerat tincidunt.
+                            Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ДЕМОНСТРАЦИЯ FLOAT (КАРТИНКА + ТЕКСТ) -->
+            <section id="float-demo">
+                <h2>Приклад використання float</h2>
+
+                <div class="float-wrapper">
+                    <img src="sample-photo.jpg" alt="Приклад зображення"
+                         class="float-image">
+
+                    <p>
+                        Це приклад обтікання текстом зображення.
+                        Елемент <code>&lt;img&gt;</code> має клас
+                        <code>.float-image</code> і стилізований за допомогою
+                        властивості <code>float: left;</code>.
+                    </p>
+                    <p>
+                        Завдяки цьому текст розташовується праворуч від картинки.
+                        Після блоку з обтіканням використовується елемент
+                        <code>clear</code>, щоб наступні секції сторінки
+                        не «заходили» на плаваючий елемент.
+                    </p>
+                </div>
+
+                <div class="clear"></div>
+            </section>
+
+            <!-- ПРОСТА ФОРМА ДЛЯ ПРИКЛАДУ -->
+            <section id="form">
+                <h2>Невелика форма</h2>
+                <form action="#" method="post">
+                    <p>
+                        <label>Ім'я:
+                            <input type="text" name="firstName">
+                        </label>
+                    </p>
+                    <p>
+                        <label>E-mail:
+                            <input type="email" name="email">
+                        </label>
+                    </p>
+                    <p>
+                        <input type="submit" value="Надіслати">
+                    </p>
+                </form>
+            </section>
+        </main>
+
+        <!-- БОКОВА ПАНЕЛЬ -->
+        <aside id="sidebar">
+            <h3>Бокова панель</h3>
+            <p>
+                Цей блок розташовано праворуч за допомогою
+                <code>float: right;</code>. Для нього також використовується
+                селектор id <code>#sidebar</code>.
+            </p>
+
+            <ul class="sidebar-links">
+                <li><a href="#tabs">Перейти до вкладок</a></li>
+                <li><a href="#float-demo">Перейти до float</a></li>
+                <li><a href="#form">Перейти до форми</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer id="main-footer">
+        <p>&copy; 2025. Лабораторна робота №2.</p>
+    </footer>
+
+    <!-- ЕЛЕМЕНТ З position: fixed -->
+    <div id="fixed-note">
+        ЛР2 CSS
+    </div>
+
+</div>
+
+</body>
+</html>

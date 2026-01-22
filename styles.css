@@ -1,0 +1,175 @@
+/* Селектор по тегу */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+}
+
+/* Селектор по id */
+#page {
+    width: 900px;
+    margin: 20px auto;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    padding: 15px;
+}
+
+/* HEADER */
+#main-header {
+    position: relative;               /* для абсолютного позиціонування підпису */
+    background-color: #e2edf8;
+    padding: 20px 15px 30px;
+    border-bottom: 1px solid #c0c0c0;
+}
+
+#main-header h1 {
+    margin: 0;
+}
+
+/* Абсолютне позиціонування підпису */
+#header-tagline {
+    position: absolute;
+    right: 20px;
+    bottom: 5px;
+    font-size: 12px;
+    color: #555;
+}
+
+/* НАВІГАЦІЯ */
+#main-nav {
+    background-color: #d1def3;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+}
+
+#main-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#main-nav li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+#main-nav a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+
+/* ОСНОВНИЙ КОНТЕНТ + SIDEBAR (float) */
+#content-wrapper {
+    overflow: hidden; /* щоб clearfix для плаваючих колонок */
+}
+
+#main-content {
+    float: left;
+    width: 64%;
+    padding-right: 10px;
+}
+
+#sidebar {
+    float: right;
+    width: 30%;
+    background-color: #f8f8ff;
+    border-left: 1px solid #dddddd;
+    padding: 10px;
+}
+
+#sidebar h3 {
+    margin-top: 0;
+}
+
+/* Селектор класу */
+.sidebar-links li {
+    margin-bottom: 4px;
+}
+
+/* FOOTER */
+#main-footer {
+    clear: both;
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #cccccc;
+    text-align: center;
+    font-size: 13px;
+    color: #555;
+}
+
+/* FLOAT-DEMO */
+.float-wrapper {
+    margin-top: 10px;
+}
+
+/* Плаваюча картинка */
+.float-image {
+    float: left;
+    width: 140px;
+    height: 90px;
+    margin: 0 10px 5px 0;
+    border: 1px solid #333;
+    background-color: #cdddf5; /* на випадок, якщо немає реального зображення */
+}
+
+/* Елемент для скидання обтікання */
+.clear {
+    clear: both;
+}
+
+/* ВКЛАДКИ (tabs) */
+.tabs {
+    border: 1px solid #cccccc;
+    padding: 8px;
+    margin-top: 10px;
+}
+
+/* Приховуємо радіокнопки */
+.tabs input[type="radio"] {
+    display: none;
+}
+
+/* Заголовки вкладок */
+.tabs label {
+    margin-right: 8px;
+    padding: 2px 6px;
+    cursor: pointer;
+}
+
+/* Активна вкладка (чорний фон як на прикладі) */
+.tabs input[type="radio"]:checked + label {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Контент вкладок спочатку прихований */
+.tab-content {
+    display: none;
+    margin-top: 10px;
+}
+
+/* Показ потрібного контенту для кожної вкладки */
+#tab1:checked ~ #content1 {
+    display: block;
+}
+
+#tab2:checked ~ #content2 {
+    display: block;
+}
+
+#tab3:checked ~ #content3 {
+    display: block;
+}
+
+/* ФИКСИРОВАННЫЙ ЭЛЕМЕНТ */
+#fixed-note {
+    position: fixed;
+    right: 10px;
+    bottom: 10px;
+    background-color: #333333;
+    color: #ffffff;
+    padding: 5px 10px;
+    font-size: 11px;
+    border-radius: 3px;
+}
